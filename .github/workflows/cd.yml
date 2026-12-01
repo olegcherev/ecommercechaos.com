@@ -24,7 +24,7 @@ jobs:
           node-version: 20.17.0
 
       - name: Cache root node modules
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: node_modules
           key: root-node_modules-v1-${{ hashFiles('package-lock.json') }}
@@ -32,7 +32,7 @@ jobs:
             root-node_modules-v1-
 
       - name: Cache ecommercechaos.com node modules
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ecommercechaos.com/node_modules
           key: node_modules-v1-${{ hashFiles('ecommercechaos.com/package-lock.json') }}

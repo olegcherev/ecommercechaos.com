@@ -19,7 +19,7 @@ jobs:
           node-version: 14.21.2
 
       - name: Cache node modules
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: node_modules
           key: node_modules-v1-${{ hashFiles('yarn.lock') }}
