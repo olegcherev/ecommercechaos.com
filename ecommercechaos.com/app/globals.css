@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-ink: #000000;
+  --color-cream: #f5f0e6;
+  --color-chaos: #e31c23;
+  --color-kraft: #a67c52;
+  --color-kraft-edge: #6b4a2e;
+  --corrugated: repeating-linear-gradient(
+    90deg,
+    #a67c52 0px,
+    #a67c52 3px,
+    #8f6844 3px,
+    #8f6844 6px
+  );
+}
+
+@layer base {
+  body {
+    @apply bg-ink text-cream antialiased;
+    font-family: var(--font-body), system-ui, sans-serif;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(166, 124, 82, 0.18), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 0%, rgba(227, 28, 35, 0.12), transparent);
+    background-attachment: fixed;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display), Impact, sans-serif;
+    @apply text-cream tracking-wide uppercase;
+  }
+
+  h1 {
+    @apply text-4xl md:text-6xl mb-6 leading-none;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl mb-5 leading-none;
+  }
+
+  h3 {
+    @apply text-2xl md:text-3xl mb-4 leading-snug;
+  }
+
+  a {
+    @apply text-chaos transition-colors duration-200 no-underline;
+  }
+
+  a:hover {
+    @apply text-cream;
+  }
+
+  p {
+    @apply mb-4 text-cream/85 leading-relaxed;
+  }
+
+  ul,
+  ol {
+    @apply mb-4 ml-6 text-cream/85;
+  }
+
+  ul {
+    @apply list-disc;
+  }
+
+  ol {
+    @apply list-decimal;
+  }
+
+  li {
+    @apply mb-2 leading-relaxed;
+  }
+
+  strong {
+    @apply font-semibold text-cream;
+  }
+}
+
+@layer components {
+  .cardboard-panel {
+    @apply relative bg-cream text-ink border-[5px] border-kraftEdge shadow-cardboard;
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.08),
+      transparent 40%
+    );
+  }
+
+  .cardboard-panel::before {
+    content: '';
+    position: absolute;
+    inset: -5px;
+    border: 5px solid transparent;
+    border-image: none;
+    pointer-events: none;
+    box-shadow: inset 0 0 0 2px rgba(166, 124, 82, 0.35);
+  }
+
+  .cardboard-edge {
+    @apply border-[4px] border-kraftEdge;
+    box-shadow:
+      5px 5px 0 0 #000,
+      inset 0 0 0 2px rgba(166, 124, 82, 0.4);
+  }
+
+  .kraft-strip {
+    background: var(--corrugated);
+    @apply h-2 w-full;
+  }
+
+  .browser-dots {
+    @apply flex items-center gap-1.5;
+  }
+
+  .browser-dots span {
+    @apply block h-2.5 w-2.5 rounded-full;
+  }
+
+  .chaos-btn {
+    @apply inline-flex items-center justify-center gap-2 bg-chaos text-cream font-display uppercase tracking-wider px-5 py-3 border-[3px] border-black shadow-cardboard-sm transition-transform duration-200;
+  }
+
+  .chaos-btn:hover {
+    @apply -translate-y-0.5 shadow-cardboard text-cream;
+  }
+
+  .cream-btn {
+    @apply inline-flex items-center justify-center gap-2 bg-cream text-ink font-display uppercase tracking-wider px-5 py-3 border-[3px] border-kraftEdge shadow-cardboard-sm transition-transform duration-200;
+  }
+
+  .cream-btn:hover {
+    @apply -translate-y-0.5 shadow-cardboard text-ink;
+  }
+
+  .prose-chaos h2,
+  .prose-chaos h3 {
+    @apply text-cream mt-8;
+  }
+
+  .prose-chaos a {
+    @apply text-chaos underline underline-offset-4;
+  }
+
+  .prose-chaos a:hover {
+    @apply text-cream;
+  }
+}

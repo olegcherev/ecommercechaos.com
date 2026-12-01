@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+
+User-agent: YandexBot
+Disallow: /
+
+
+Sitemap: https://devactivity.com/sitemap.xml

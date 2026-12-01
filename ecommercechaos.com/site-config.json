@@ -1,0 +1,26 @@
+{
+  "siteName": "eCommerce Chaos",
+  "siteDomain": "ecommercechaos.com",
+  "spreadsheetId": "1LyxRWVTLURbVLHAjkZ-1LeOIrUoPqe3g-KPObaUXbSY",
+  "appsScriptProjectId": "18TNQnkyxVO02wKgsRr6VfoM0M4DT6HAU0ENuvTDjVrlzRtVGQvgwvifS",
+  "sheets": [
+    {
+      "name": "pages",
+      "gid": "1596155915",
+      "layout": "default",
+      "itemsPerPage": 12
+    },
+    {
+      "name": "episodes",
+      "gid": "527262630",
+      "layout": "episodes",
+      "itemsPerPage": 12
+    },
+    {
+      "name": "characters",
+      "gid": "990573297",
+      "layout": "default",
+      "itemsPerPage": 12
+    }
+  ]
+}

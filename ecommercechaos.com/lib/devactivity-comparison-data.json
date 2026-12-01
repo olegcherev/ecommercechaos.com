@@ -1,0 +1,692 @@
+{
+  "free": {
+    "id": 1,
+    "attributes": {
+      "Name": "devActivity Free",
+      "priceMonthly": "$0",
+      "createdAt": "2023-03-24T13:51:43.344Z",
+      "updatedAt": "2023-10-13T13:01:54.439Z",
+      "publishedAt": "2023-03-24T13:51:45.057Z",
+      "Item": [
+        {
+          "id": 39,
+          "title": "Trial",
+          "sectionName": "General",
+          "textValue": "No need",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 225,
+          "title": "Pricing Plan",
+          "sectionName": "General",
+          "textValue": "No need",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 38,
+          "title": "Require Source Code Access",
+          "sectionName": "General",
+          "textValue": "No",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": "The access to the Source Code as needed by a Party for performing its activities within the project context."
+        },
+        {
+          "id": 40,
+          "title": "Data Retention Period",
+          "sectionName": "General",
+          "textValue": "45 Days",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": "The amount of time that a Party holds onto information."
+        },
+        {
+          "id": 41,
+          "title": "Users/Teams",
+          "sectionName": "General",
+          "textValue": "Unlimited",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 42,
+          "title": "Repositories",
+          "sectionName": "General",
+          "textValue": "Unlimited",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 43,
+          "title": "Contribution Score",
+          "sectionName": "Activity Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "The method of measuring developer performance on an elevated scale for rolling up individual metrics into high-level categories of performance that are consistent across the team."
+        },
+        {
+          "id": 47,
+          "title": "Number of Commits",
+          "sectionName": "Activity Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 48,
+          "title": "Number of Pull Requests",
+          "sectionName": "Activity Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 44,
+          "title": "Number of Code Reviews",
+          "sectionName": "Activity Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 45,
+          "title": "Number of Issues",
+          "sectionName": "Activity Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 46,
+          "title": "Cycle Time",
+          "sectionName": "Quality Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "The amount of time the team spends actually working on completing a specific task from start to finish."
+        },
+        {
+          "id": 50,
+          "title": "Coding Time",
+          "sectionName": "Quality Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "The time it takes from the first commit until a pull request is issued."
+        },
+        {
+          "id": 51,
+          "title": "Pickup Time",
+          "sectionName": "Quality Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "The time it takes from when a pull request is issued until a review has started."
+        },
+        {
+          "id": 49,
+          "title": "Review Time",
+          "sectionName": "Quality Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "The time it takes to complete a code review and get a pull request merged. "
+        },
+        {
+          "id": 52,
+          "title": "Deployment Frequency",
+          "sectionName": "Quality Metrics",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": "This means how often new code changes are deployed to production. It’s a measure of a team’s speed and agility. This metric is correlated with both the speed and the quality of your engineering team."
+        },
+        {
+          "id": 53,
+          "title": "Change Lead Time",
+          "sectionName": "Quality Metrics",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": "The time it takes to implement a code change from the moment it is requested until it is deployed into production. This metric includes all the necessary steps for the change to be implemented, such as code review, testing, and deployment."
+        },
+        {
+          "id": 54,
+          "title": "Change Failure Rate",
+          "sectionName": "Quality Metrics",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": "The percentage of deployments that lead to failures after they reach production or are released to end-users."
+        },
+        {
+          "id": 62,
+          "title": "Other Additional Metrics",
+          "sectionName": "Quality Metrics",
+          "textValue": "Coming Soon",
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 55,
+          "title": "Alerts",
+          "sectionName": "Other",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "Important messages about potential problems to fix."
+        },
+        {
+          "id": 56,
+          "title": "Benchmarking",
+          "sectionName": "Other",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": "Compare your data with aggregated industry data from other companies who share their data. "
+        },
+        {
+          "id": 57,
+          "title": "Individual Performance Review",
+          "sectionName": "Other",
+          "textValue": "30 Days Overview",
+          "booleanValue": null,
+          "valueHint": "Data on team performance or individual performance.",
+          "titleHint": "Performance output is based on data and analytics collected by the Party. Managers use assessment to evaluate developers' progress, strengths, weaknesses, and productivity."
+        },
+        {
+          "id": 58,
+          "title": "XP for Contributions, Levels",
+          "sectionName": "Gamification",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "Experience points (XP) are a unit of measurement of developers' work activity earned by completing tasks or objectives. The accumulation of XP represents a developer's progress and level of expertise."
+        },
+        {
+          "id": 59,
+          "title": "Challenges and Achievements",
+          "sectionName": "Gamification",
+          "textValue": "Basic Set",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": "A challenge is something new and difficult which requires great effort and determination. An achievement is some result that someone has succeeded in doing, especially after a lot of effort. "
+        },
+        {
+          "id": 60,
+          "title": "Appreciation Badges",
+          "sectionName": "Gamification",
+          "textValue": null,
+          "booleanValue": false,
+          "valueHint": null,
+          "titleHint": "Symbolic and visual items are used in workplaces to reward, recognize, and highlight the achievements and contributions of employees."
+        },
+        {
+          "id": 61,
+          "title": "Email Reports",
+          "sectionName": "Common Features",
+          "textValue": "Daily/Weekly/Monthly",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 63,
+          "title": "Data Export",
+          "sectionName": "Common Features",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 71,
+          "title": "API",
+          "sectionName": "Common Features",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 64,
+          "title": "Support",
+          "sectionName": "Support & Consulting",
+          "textValue": "Community Disussions",
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 65,
+          "title": "Account Manager",
+          "sectionName": "Support & Consulting",
+          "textValue": null,
+          "booleanValue": false,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 66,
+          "title": "Individual Training/Consulting",
+          "sectionName": "Support & Consulting",
+          "textValue": null,
+          "booleanValue": false,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 67,
+          "title": "GitHub",
+          "sectionName": "Integrations",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 68,
+          "title": "GitLab",
+          "sectionName": "Integrations",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 69,
+          "title": "BitBucket",
+          "sectionName": "Integrations",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 70,
+          "title": "Slack",
+          "sectionName": "Integrations",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 72,
+          "title": "Jira",
+          "sectionName": "Integrations",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 73,
+          "title": "Other",
+          "sectionName": "Integrations",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        }
+      ]
+    }
+  },
+  "premium": {
+    "id": 1,
+    "attributes": {
+      "Name": "devActivity Premium",
+      "priceMonthly": "$10",
+      "createdAt": "2023-03-24T13:51:52.116Z",
+      "updatedAt": "2023-10-13T12:07:46.451Z",
+      "publishedAt": "2023-03-24T13:51:53.502Z",
+      "Item": [
+        {
+          "id": 74,
+          "title": "Trial",
+          "sectionName": "General",
+          "textValue": "30 Days",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 226,
+          "title": "Pricing Plan",
+          "sectionName": "General",
+          "textValue": "Monthly/Annually",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 75,
+          "title": "Require Source Code Access",
+          "sectionName": "General",
+          "textValue": "No",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": "The access to the Source Code as needed by a Party for performing its activities within the project context."
+        },
+        {
+          "id": 76,
+          "title": "Data Retention Period",
+          "sectionName": "General",
+          "textValue": "Unlimited",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": "The amount of time that a Party holds onto information."
+        },
+        {
+          "id": 77,
+          "title": "Users/Teams",
+          "sectionName": "General",
+          "textValue": "Unlimited",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 78,
+          "title": "Repositories",
+          "sectionName": "General",
+          "textValue": "Unlimited",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 79,
+          "title": "Contribution Score",
+          "sectionName": "Activity Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "The method of measuring developer performance on an elevated scale for rolling up individual metrics into high-level categories of performance that are consistent across the team."
+        },
+        {
+          "id": 80,
+          "title": "Number of Commits",
+          "sectionName": "Activity Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 81,
+          "title": "Number of Pull Requests",
+          "sectionName": "Activity Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 84,
+          "title": "Number of Code Reviews",
+          "sectionName": "Activity Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 85,
+          "title": "Number of Issues",
+          "sectionName": "Activity Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 82,
+          "title": "Cycle Time",
+          "sectionName": "Quality Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "The amount of time the team spends actually working on completing a specific task from start to finish."
+        },
+        {
+          "id": 83,
+          "title": "Coding Time",
+          "sectionName": "Quality Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "The time it takes from the first commit until a pull request is issued."
+        },
+        {
+          "id": 86,
+          "title": "Pickup Time",
+          "sectionName": "Quality Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "The time it takes from when a pull request is issued until a review has started."
+        },
+        {
+          "id": 87,
+          "title": "Review Time",
+          "sectionName": "Quality Metrics",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "The time it takes to complete a code review and get a pull request merged. "
+        },
+        {
+          "id": 93,
+          "title": "Deployment Frequency",
+          "sectionName": "Quality Metrics",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": "This means how often new code changes are deployed to production. It’s a measure of a team’s speed and agility. This metric is correlated with both the speed and the quality of your engineering team."
+        },
+        {
+          "id": 88,
+          "title": "Change Lead Time",
+          "sectionName": "Quality Metrics",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": "The time it takes to implement a code change from the moment it is requested until it is deployed into production. This metric includes all the necessary steps for the change to be implemented, such as code review, testing, and deployment."
+        },
+        {
+          "id": 89,
+          "title": "Change Failure Rate",
+          "sectionName": "Quality Metrics",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": "The percentage of deployments that lead to failures after they reach production or are released to end-users."
+        },
+        {
+          "id": 90,
+          "title": "Other Additional Metrics",
+          "sectionName": "Quality Metrics",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 91,
+          "title": "Alerts",
+          "sectionName": "Other",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "Important messages about potential problems to fix."
+        },
+        {
+          "id": 92,
+          "title": "Benchmarking",
+          "sectionName": "Other",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": "Compare your data with aggregated industry data from other companies who share their data. "
+        },
+        {
+          "id": 94,
+          "title": "Individual Performance Review",
+          "sectionName": "Other",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": "Data on team performance or individual performance for the required time (week, month, quarter, year, and more).",
+          "titleHint": "Performance output is based on data and analytics collected by the Party. Managers use assessment to evaluate developers' progress, strengths, weaknesses, and productivity."
+        },
+        {
+          "id": 95,
+          "title": "XP for Contributions, Levels",
+          "sectionName": "Gamification",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "Experience points (XP) are a unit of measurement of developers' work activity earned by completing tasks or objectives. The accumulation of XP represents a developer's progress and level of expertise."
+        },
+        {
+          "id": 96,
+          "title": "Challenges and Achievements",
+          "sectionName": "Gamification",
+          "textValue": "Extended Set",
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "A challenge is something new and difficult which requires great effort and determination. An achievement is some result that someone has succeeded in doing, especially after a lot of effort. "
+        },
+        {
+          "id": 97,
+          "title": "Appreciation Badges",
+          "sectionName": "Gamification",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": "Symbolic and visual items are used in workplaces to reward, recognize, and highlight the achievements and contributions of employees."
+        },
+        {
+          "id": 98,
+          "title": "Email Reports",
+          "sectionName": "Common Features",
+          "textValue": "Daily/Weekly/Monthly",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 99,
+          "title": "Data Export",
+          "sectionName": "Common Features",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 100,
+          "title": "API",
+          "sectionName": "Common Features",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 101,
+          "title": "Support",
+          "sectionName": "Support & Consulting",
+          "textValue": "Email",
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 102,
+          "title": "Account Manager",
+          "sectionName": "Support & Consulting",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 103,
+          "title": "Individual Training/Consulting",
+          "sectionName": "Support & Consulting",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 104,
+          "title": "GitHub",
+          "sectionName": "Integrations",
+          "textValue": null,
+          "booleanValue": true,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 105,
+          "title": "GitLab",
+          "sectionName": "Integrations",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 106,
+          "title": "BitBucket",
+          "sectionName": "Integrations",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 107,
+          "title": "Slack",
+          "sectionName": "Integrations",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 108,
+          "title": "Jira",
+          "sectionName": "Integrations",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        },
+        {
+          "id": 109,
+          "title": "Other",
+          "sectionName": "Integrations",
+          "textValue": "Coming Soon",
+          "booleanValue": null,
+          "valueHint": null,
+          "titleHint": null
+        }
+      ]
+    }
+  }
+}

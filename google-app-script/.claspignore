@@ -1,0 +1,5 @@
+# Local clone snapshots — never push to Apps Script
+.remote-*/
+
+# Docs / scratch
+*.md

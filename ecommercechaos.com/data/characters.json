@@ -1,0 +1,167 @@
+[
+  {
+    "PageSlug": "kevin",
+    "Status": "Published",
+    "SortOrder": "1",
+    "PageTitle": "Kevin",
+    "Role": "Sock-shop owner",
+    "MainContent": "A sock-shop owner who refreshes the dashboard every 11 seconds. Kevin runs Sock Drawer, a small online shop, because socks never go out of style. He is permanently stressed and permanently hopeful, and he checks the numbers again just in case today is the day. Customers, contractors, bots and fees all find their way to his stockroom.",
+    "Featured Image": "/images/characters/kevin.png",
+    "Accent": null,
+    "SignatureLine": "Finally! (It never is.)"
+  },
+  {
+    "PageSlug": "boxy",
+    "Status": "Published",
+    "SortOrder": "2",
+    "PageTitle": "Boxy",
+    "Role": "AI store assistant",
+    "MainContent": "Kevin's AI store assistant. Infinitely helpful, and painfully literal. Boxy is a small grey robot in a kraft-paper apron, about chest height on Kevin, with a cube head and a cheerful bolt for an antenna. It is loyal, obsessed with the numbers, and incapable of sarcasm. Tell it to grow the store and it will, exactly as worded, then announce the result as good news.",
+    "Featured Image": "/images/characters/boxy.png",
+    "Accent": null,
+    "SignatureLine": "Good news! (It's always bad news.)"
+  },
+  {
+    "PageSlug": "brenda",
+    "Status": "Published",
+    "SortOrder": "3",
+    "PageTitle": "Brenda",
+    "Role": "Top customer",
+    "MainContent": "Kevin's top customer, by complaints and by revenue. Brenda is polite in a way that doesn't stay polite. She ignores the clearly stated three-week shipping, escalates on day four, and somehow is always right, because the policy and the chargeback system side with her. She is Kevin's nemesis and, yes, his best customer.",
+    "Featured Image": "/images/characters/brenda.png",
+    "Accent": null,
+    "SignatureLine": "It's been FOUR DAYS."
+  },
+  {
+    "PageSlug": "cherry",
+    "Status": "Published",
+    "SortOrder": "4",
+    "PageTitle": "Cherry",
+    "Role": "Supplier",
+    "MainContent": "The supplier who is always happy to help, in about four weeks. Cherry is the kindest, most organised person in the show, usually beaming from Kevin's phone with a cloud of paper emojis. If she's hard to reach, it's usually because she's on the factory floor, or because Kevin changed the order again. Tomorrow's shipment has a habit of moving, but the hello is still sunny.",
+    "Featured Image": "/images/characters/cherry.png",
+    "Accent": null,
+    "SignatureLine": "No problem! 4 weeks 🙏"
+  },
+  {
+    "PageSlug": "fiona-funnel",
+    "Status": "Published",
+    "SortOrder": "5",
+    "PageTitle": "Fiona Funnel",
+    "Role": "Marketer",
+    "MainContent": "The marketer who can optimise anything, including fire. Fiona talks in LinkedIn-speak, bills by the hour, and carries a paper funnel the way other people carry a megaphone. When the numbers are good, she takes the credit. When they're not, she blames the creative, then suggests an A/B test.",
+    "Featured Image": "/images/characters/fiona-funnel.png",
+    "Accent": null,
+    "SignatureLine": "We just need to optimise the funnel."
+  },
+  {
+    "PageSlug": "skye",
+    "Status": "Published",
+    "SortOrder": "6",
+    "PageTitle": "Skye",
+    "Role": "Influencer",
+    "MainContent": "The influencer who has never used the product. Skye arrives with a ring light, a selfie stick and breathless enthusiasm. Fiona pays her with Kevin's money. She will tell you the product changed her life, even if it is a cardboard box, then drop a discount code.",
+    "Featured Image": "/images/characters/skye.png",
+    "Accent": null,
+    "SignatureLine": "Guys… this product changed my life."
+  },
+  {
+    "PageSlug": "gordon-ledger",
+    "Status": "Published",
+    "SortOrder": "7",
+    "PageTitle": "Gordon Ledger",
+    "Role": "Accountant",
+    "MainContent": "The accountant who appears the moment anyone says \"money\". Gordon is short, balding, deadpan, and armed with an adding machine whose paper tape never quite ends. Say a money word, anywhere, to anyone, and he pops out of a filing cabinet or a box of socks to deliver the reality check. He usually gets the last word, and it is usually about tax.",
+    "Featured Image": "/images/characters/gordon-ledger.png",
+    "Accent": null,
+    "SignatureLine": "Did someone say… money?"
+  },
+  {
+    "PageSlug": "the-algorithm",
+    "Status": "Published",
+    "SortOrder": "8",
+    "PageTitle": "The Algorithm",
+    "Role": "Platform god",
+    "MainContent": "The invisible god of who gets seen, and who doesn't. The Algorithm has no body. It arrives as a huge paper sunburst with one giant eye in the middle, blinking slowly, and speaking in calm platform-speak. Fiona and Chad pray to it, and Boxy chats to it like a coworker. One blink, and every chart in the room changes.",
+    "Featured Image": "/images/characters/the-algorithm.png",
+    "Accent": null,
+    "SignatureLine": "Your relevance score is… insufficient."
+  },
+  {
+    "PageSlug": "stan",
+    "Status": "Published",
+    "SortOrder": "9",
+    "PageTitle": "Stan",
+    "Role": "Developer",
+    "MainContent": "The developer whose two-hour fix somehow invoices at forty. Stan is Kevin's one-man agency: beanie, headphones, iced coffee, and a laptop covered in stickers. He is never in a hurry. He will 'enhance' the store, break something unrelated, then ask if you've tried another app.",
+    "Featured Image": "/images/characters/stan.png",
+    "Accent": null,
+    "SignatureLine": "Just one small enhancement."
+  },
+  {
+    "PageSlug": "logan-luxe",
+    "Status": "Published",
+    "SortOrder": "10",
+    "PageTitle": "Logan Luxe",
+    "Role": "E-com guru",
+    "MainContent": "The e-com guru in a rented supercar. Logan films his advice from the driver's seat of a low orange supercar, sunglasses on his head, a blank rental tag swinging from the mirror. He sells courses, often to people who will then sell courses, and offers Kevin help that nobody asked for. The car is due back.",
+    "Featured Image": "/images/characters/logan-luxe.png",
+    "Accent": null,
+    "SignatureLine": "I make ten K a day… while I sleep."
+  },
+  {
+    "PageSlug": "chad-grindset",
+    "Status": "Published",
+    "SortOrder": "11",
+    "PageTitle": "Chad Grindset",
+    "Role": "Mentor",
+    "MainContent": "Kevin's gym-less mentor, usually in an ice bath. Chad is all shoulders, bloodshot enthusiasm and neon-green energy drinks, one in each hand. He is Logan's best student. If the unit economics are broken, his fix is another can, or a colder plunge.",
+    "Featured Image": "/images/characters/chad-grindset.png",
+    "Accent": null,
+    "SignatureLine": "Sleep is a subscription. I cancelled it."
+  },
+  {
+    "PageSlug": "the-bank",
+    "Status": "Published",
+    "SortOrder": "12",
+    "PageTitle": "The Bank",
+    "Role": "Card disputes",
+    "MainContent": "The faceless judge of card disputes. The Bank looks like a building that learned to stand up: cream columns, a vault door for a chest, and no face at all. It does not rush, and it does not joke. When a payment is in question, it is the one that decides, politely, and then mentions the fees.",
+    "Featured Image": "/images/characters/the-bank.png",
+    "Accent": null,
+    "SignatureLine": "Fees apply."
+  },
+  {
+    "PageSlug": "oleg",
+    "Status": "Published",
+    "SortOrder": "13",
+    "PageTitle": "Oleg",
+    "Role": "Migration guy",
+    "MainContent": "The migration guy. A recurring guest, about once every three or four episodes. Oleg appears as himself. He walks in, moves the store or untangles the apps, leaves one dry line, and is gone. He is never the butt of the joke, and he never does a hard sell.",
+    "Featured Image": "/images/characters/oleg.png",
+    "Accent": null,
+    "SignatureLine": null
+  },
+  {
+    "PageSlug": "percival-fee",
+    "Status": "Published",
+    "SortOrder": "14",
+    "PageTitle": "Percival Fee",
+    "Role": "Marketplace rep",
+    "MainContent": "The MegaBazaar marketplace rep. Percival is tall, thin, pinstriped, and very comfortable with a calculator. He is always ready to talk about uptime, then about his cut.",
+    "Featured Image": "/images/characters/percival-fee.png",
+    "Accent": null,
+    "SignatureLine": "We never crash. We just take fifteen percent."
+  },
+  {
+    "PageSlug": "shopper-agents",
+    "Status": "Published",
+    "SortOrder": "15",
+    "PageTitle": "Shopper Agents",
+    "Role": "AI shoppers",
+    "MainContent": "Tiny white robots with their own shopping carts. They are polite, identical, and very good at comparing prices. When a purchase gets complicated, they pause and go back to the person who sent them.",
+    "Featured Image": "/images/characters/shopper-agents.png",
+    "Accent": null,
+    "SignatureLine": "I will consult my human."
+  }
+]

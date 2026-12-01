@@ -1,0 +1,26 @@
+{
+  "name": "ecommercechaos.com",
+  "version": "1.0.0",
+  "description": "eCommerce Chaos static site from Google Sheets",
+  "type": "module",
+  "scripts": {
+    "sync": "tsx scripts/sync.ts",
+    "sync:site": "tsx scripts/sync.ts",
+    "create-site": "tsx scripts/create-site.ts",
+    "generate-layouts": "tsx scripts/generate-layouts.ts",
+    "fix-data": "tsx scripts/fix-data.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2",
+    "remark": "^15.0.1",
+    "remark-html": "^16.0.1"
+  }
+}

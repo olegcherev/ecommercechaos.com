@@ -1,0 +1,84 @@
+name: CD
+
+on:
+  push:
+    branches:
+      - main
+      - release/*
+  workflow_dispatch:
+  schedule:
+    # Run daily at 8 AM UTC
+    - cron: '0 8 * * *'
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    environment: production
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Use Node.js 20.17.0
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20.17.0
+
+      - name: Cache root node modules
+        uses: actions/cache@v4
+        with:
+          path: node_modules
+          key: root-node_modules-v1-${{ hashFiles('package-lock.json') }}
+          restore-keys: |
+            root-node_modules-v1-
+
+      - name: Cache ecommercechaos.com node modules
+        uses: actions/cache@v4
+        with:
+          path: ecommercechaos.com/node_modules
+          key: node_modules-v1-${{ hashFiles('ecommercechaos.com/package-lock.json') }}
+          restore-keys: |
+            node_modules-v1-
+
+      - name: Install root dependencies
+        run: npm ci
+
+      - name: Install ecommercechaos.com dependencies
+        working-directory: ecommercechaos.com
+        run: npm ci
+
+      - name: Sync data from Google Sheets
+        run: npm run sync:site ecommercechaos.com
+
+      - name: Build and export static site
+        working-directory: ecommercechaos.com
+        run: npm run build
+        env:
+          NEXT_PUBLIC_ENV: production
+
+      - name: Deploy to S3
+        uses: jakejarvis/s3-sync-action@master
+        with:
+          args: --acl private --follow-symlinks --delete
+        env:
+          AWS_S3_BUCKET: ecommercechaos.com
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          AWS_REGION: ${{ secrets.AWS_REGION }}
+          SOURCE_DIR: 'ecommercechaos.com/out'
+
+      - name: Invalidate CloudFront
+        uses: chetan/invalidate-cloudfront-action@v2
+        env:
+          DISTRIBUTION: ${{ secrets.AWS_CLOUDFRONT_DISTRIBUTION_ID }}
+          PATHS: '/*'
+          AWS_REGION: ${{ secrets.AWS_REGION }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+
+      - name: Google Chat Notification
+        uses: barecheck/google-chat-message-action@v0.1
+        with:
+          app_name: ECOMMERCECHAOS.COM
+          description: ${{ github.event.head_commit.message || 'Daily scheduled deployment' }}
+          webhook_url: ${{ secrets.GOOGLE_CHAT_WEBHOOK }}
+          status: success

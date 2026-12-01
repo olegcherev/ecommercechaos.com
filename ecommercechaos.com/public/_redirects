@@ -1,0 +1,12 @@
+# Cloudflare Pages redirects file
+# Automatically generated
+# This file is copied to the output directory during build
+
+# Note: www to non-www redirects should be configured in Cloudflare Dashboard:
+# 1. DNS: Add CNAME record for www pointing to your Pages domain
+# 2. Page Rules: Create a rule to redirect www.* to https://:hostname/:path (301)
+# 
+# The _redirects file only supports relative path redirects, not hostname-based redirects.
+# Example of valid redirects:
+# /old-path /new-path 301
+# /another-old /another-new 302
