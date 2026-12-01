@@ -27,16 +27,41 @@ export const metadata: Metadata = {
   title: SITE.name,
   description:
     'Cut-paper animated comedy about running an online store in the age of bots, algorithms, and AI assistants.',
+  metadataBase: new URL(`https://${SITE.domain}`),
   icons: {
     icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
       { url: '/favicon-96x96.png', sizes: '96x96', type: 'image/png' },
       { url: '/favicon.svg', type: 'image/svg+xml' },
-      { url: '/favicon.ico', type: 'image/x-icon' },
     ],
     apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
     shortcut: '/favicon.ico',
   },
   manifest: '/site.webmanifest',
+  openGraph: {
+    title: SITE.name,
+    description:
+      'Cut-paper animated comedy about running an online store in the age of bots, algorithms, and AI assistants.',
+    url: `https://${SITE.domain}`,
+    siteName: SITE.name,
+    images: [
+      {
+        url: SITE.ogImagePath,
+        width: 1200,
+        height: 630,
+        alt: SITE.name,
+      },
+    ],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: SITE.name,
+    description:
+      'Cut-paper animated comedy about running an online store in the age of bots, algorithms, and AI assistants.',
+    images: [SITE.ogImagePath],
+  },
 };
 
 async function getSiteConfig() {

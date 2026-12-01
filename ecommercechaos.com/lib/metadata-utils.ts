@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import type { ContentItem } from '@/lib/content-processor';
 import { getSiteConfig } from './config-utils';
+import { SITE } from './site';
 
 /**
  * Generates metadata for a page
@@ -24,15 +25,15 @@ export async function generatePageMetadata(
   const title = page.MetaTitle || page.PageTitle || 'Page';
   const description = page['Meta Description'] || undefined;
 
-  // Get Featured Image (for blog posts)
+  // Prefer page Featured Image; fall back to site OG art
   const featuredImage = page['Featured Image'] || null;
   const ogImage = featuredImage
     ? featuredImage.startsWith('http')
       ? featuredImage
       : `${baseUrl}${featuredImage.startsWith('/') ? featuredImage : `/${featuredImage}`}`
     : baseUrl
-    ? `${baseUrl}/favicon-96x96.png`
-    : '/favicon-96x96.png';
+    ? `${baseUrl}${SITE.ogImagePath}`
+    : SITE.ogImagePath;
 
   return {
     title,

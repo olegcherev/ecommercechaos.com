@@ -32,7 +32,7 @@ export async function generateMetadata(): Promise<Metadata> {
       : undefined;
 
   const baseUrl = config.siteDomain ? `https://${config.siteDomain}` : `https://${SITE.domain}`;
-  const featuredImage = `${baseUrl}/images/ecommerce-chaos-logo.png`;
+  const featuredImage = `${baseUrl}${SITE.ogImagePath}`;
 
   return {
     title,

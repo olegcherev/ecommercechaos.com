@@ -7,6 +7,7 @@ export const SITE = {
   shopUrl: 'https://shop.ecommercechaos.com',
   youtubeUrl: 'https://www.youtube.com/@ecommercechaos',
   youtubeChannelId: 'UCMsOvhM0i4mM792iDlchhNg',
+  ogImagePath: '/images/og-image.png',
   social: {
     x: 'https://x.com/ecommercechaos',
     linkedin: 'https://www.linkedin.com/company/ecommerce-chaos',
