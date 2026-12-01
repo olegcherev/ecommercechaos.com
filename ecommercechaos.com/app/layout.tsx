@@ -83,22 +83,21 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     <html lang="en" className="h-full scroll-smooth bg-ink antialiased">
       <head>
         <meta name="robots" content="all" />
+        <Script id="gtm-datalayer" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
+        </Script>
         <Script
-          strategy="afterInteractive"
           id="gtm-script"
-          dangerouslySetInnerHTML={{
-            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-        })(window,document,'script','dataLayer','GTM-PBKK8S3');`,
-          }}
+          strategy="afterInteractive"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-KHQD9XHS"
         />
       </head>
       <body className={`${display.variable} ${body.variable} flex h-full flex-col font-sans`} suppressHydrationWarning>
         <noscript
           dangerouslySetInnerHTML={{
-            __html: `<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PBKK8S3"
+            __html: `<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KHQD9XHS"
             height="0" width="0" style="display:none;visibility:hidden"></iframe>`,
           }}
         />
