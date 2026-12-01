@@ -11,7 +11,7 @@ jobs:
 
     steps:
       - name: Check if points label added
-        uses: actions/github-script@v3
+        uses: actions/github-script@v9
         with:
           script: |
             const getLabels = async () => {
@@ -47,7 +47,7 @@ jobs:
               core.setFailed('Points label is not added')
 
       - name: Check if PR type label added
-        uses: actions/github-script@v3
+        uses: actions/github-script@v9
         with:
           script: |
             const getLabels = async () => {
