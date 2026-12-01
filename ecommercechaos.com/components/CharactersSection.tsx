@@ -49,6 +49,9 @@ export async function CharactersSection({
         <p className="mt-3 mb-0 text-cream/80">
           eCommerce Chaos follows Kevin, a stressed sock-shop owner, his over-eager AI assistant Boxy, and everyone in online retail who wants a piece of them. These are the cardboard regulars.
         </p>
+        <p className="mt-4 mb-0 border-l-[3px] border-chaos pl-4 text-sm text-cream/70">
+          Disclaimer: the author is aware of the quality of these portraits. Boxy said this should lead to higher conversion.
+        </p>
       </div>
 
       <ul className="mb-0 ml-0 grid list-none grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
