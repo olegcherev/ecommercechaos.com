@@ -44,7 +44,7 @@ export async function generateMetadata(): Promise<Metadata> {
       description,
       url: baseUrl,
       siteName: config.siteName || SITE.name,
-      images: [{ url: featuredImage, width: 1200, height: 630, alt: title }],
+      images: [{ url: featuredImage, width: 1200, height: 210, alt: title }],
       type: 'website',
     },
     twitter: {

@@ -49,7 +49,7 @@ export const metadata: Metadata = {
       {
         url: SITE.ogImagePath,
         width: 1200,
-        height: 630,
+        height: 210,
         alt: SITE.name,
       },
     ],

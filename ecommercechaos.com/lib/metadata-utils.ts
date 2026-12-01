@@ -53,7 +53,7 @@ export async function generatePageMetadata(
         {
           url: ogImage,
           width: 1200,
-          height: 630,
+          height: 210,
           alt: title,
         },
       ],
