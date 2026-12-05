@@ -33,8 +33,8 @@ const PL_CONFIG = {
   GEMINI_API_KEY: PropertiesService.getScriptProperties().getProperty('GEMINI_API_KEY'),
   // Align with google-app-script/internal-content-poster.gs
   DRIVE_FOLDER_ID: PropertiesService.getScriptProperties().getProperty('DRIVE_FOLDER_ID') || '1DN7ZAFy4EsqVXPpVJUHgdmJHo9ZZeTpg',
-  GEMINI_TEXT_MODEL: 'gemini-2.5-flash',
-  GEMINI_IMAGE_MODEL: 'gemini-2.5-flash-image',
+  GEMINI_TEXT_MODEL: 'gemini-3.6-flash',
+  GEMINI_IMAGE_MODEL: 'gemini-3.1-flash-lite-image',
   DRIVE_IMAGE_THUMBNAIL_WIDTH: 755,
   MAX_CONTENT_CHARS: 45000,
   DEFAULT_PROMPT_CUSTOMIZATION:

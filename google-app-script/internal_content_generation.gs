@@ -33,8 +33,8 @@ const CONFIG = {
   SITE_URL: 'ecommercechaos.com',
 
   // --- Models ---
-  TEXT_MODEL: 'gemini-2.5-flash', 
-  IMAGE_MODEL: 'gemini-2.5-flash-image', 
+  TEXT_MODEL: 'gemini-3.6-flash', 
+  IMAGE_MODEL: 'gemini-3.1-flash-lite-image', 
 
   // --- Post Settings ---
   AUTHOR_NAME: 'eCommerce Chaos Team',

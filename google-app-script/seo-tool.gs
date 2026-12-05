@@ -197,7 +197,7 @@ const SEO_CONFIG = {
   DATAFORSEO_PASSWORD: PropertiesService.getScriptProperties().getProperty('DATAFORSEO_PASSWORD'),
   GEMINI_API_KEY: PropertiesService.getScriptProperties().getProperty('GEMINI_API_KEY'),
   DATAFORSEO_BASE: 'https://api.dataforseo.com/v3/',
-  GEMINI_MODEL: 'gemini-2.5-flash',
+  GEMINI_MODEL: 'gemini-3.6-flash',
   LOCATION_CODE: 2840,
   LANGUAGE_CODE: 'en',
   DEVICE: 'desktop',
