@@ -23,5 +23,30 @@
     "Duration": null,
     "Season": "1",
     "IsShort": "FALSE"
+  },
+  {
+    "PageSlug": "ep-2-day-four",
+    "Status": "Published",
+    "PublishDate": "08.12.2026",
+    "UpdateDate": null,
+    "ParentPageSlug": null,
+    "MetaTitle": "eCommerce Chaos Ep. 2: Day Four",
+    "Meta Description": "Brenda ordered socks that were supposed to take up to three weeks. On day four she calls Kevin's shop, and she has a lawyer.",
+    "Robots Meta Tag": "index, follow",
+    "Canonical URL": "https://ecommercechaos.com/",
+    "Schema Type": "TVEpisode",
+    "Primary Keyword": "ecommerce chaos episode 2",
+    "Secondary Keywords": "online store comedy, customer service, shipping, cut-paper animation",
+    "PageTitle": "Ep. 2: Day Four",
+    "MainContent": "<p>Brenda ordered socks that were supposed to take \"up to three weeks\". On day four she calls Kevin's shop, and she has a lawyer. Kevin rings his supplier Cherry, who says \"up to four weeks\". Then Boxy, Kevin's AI assistant, answers Brenda. Politely. By copying Cherry.</p><p>Brenda wants to speak to the founder's founder. The socks turn up on day five, sixteen days early, and she gives them one star.</p><p>A cut-paper comedy about running an online store. New chaos every week.</p>",
+    "AuthorName": "eCommerce Chaos",
+    "Tags": "customer service, shipping, Brenda, Boxy, Cherry, animation",
+    "Featured Image": "https://i.ytimg.com/vi/_XUaCLBwnI8/hqdefault.jpg",
+    "EpisodeNumber": "2",
+    "YouTubeURL": "https://www.youtube.com/watch?v=_XUaCLBwnI8",
+    "YouTubeVideoId": "_XUaCLBwnI8",
+    "Duration": null,
+    "Season": "1",
+    "IsShort": "FALSE"
   }
 ]
