@@ -48,5 +48,30 @@
     "Duration": null,
     "Season": "1",
     "IsShort": "FALSE"
+  },
+  {
+    "PageSlug": "ep-3-just-one-small-enhancement",
+    "Status": "Published",
+    "PublishDate": "09.12.2026",
+    "UpdateDate": null,
+    "ParentPageSlug": null,
+    "MetaTitle": "eCommerce Chaos Ep. 3: Just One Small Enhancement",
+    "Meta Description": "Kevin wants more conversions. Stan has an easy fix: just one small enhancement. The checkout button falls off the page.",
+    "Robots Meta Tag": "index, follow",
+    "Canonical URL": "https://ecommercechaos.com/",
+    "Schema Type": "TVEpisode",
+    "Primary Keyword": "ecommerce chaos episode 3",
+    "Secondary Keywords": "online store comedy, developer, Shopify apps, cut-paper animation",
+    "PageTitle": "Ep. 3: Just One Small Enhancement",
+    "MainContent": "<p>Kevin wants more conversions. Stan, his developer, has an easy fix: \"Just one small enhancement.\" He taps, and Kevin's checkout button falls off the page.</p><p>Then comes a countdown timer, then a lifestyle photo of Stan's iced coffee. Apps pile up, the page turns pink, and Boxy, Kevin's AI assistant, optimises the store from fourteen apps to fifteen. Gordon has bad news about the bills.</p><p>Kevin begs for no more apps. Stan adds one more small enhancement. It removes apps.</p><p>A cut-paper comedy about running an online store. New chaos every week.</p>",
+    "AuthorName": "eCommerce Chaos",
+    "Tags": "developer, Shopify apps, Stan, Boxy, Gordon, animation",
+    "Featured Image": "https://i.ytimg.com/vi/nB5yc-sc1mo/hqdefault.jpg",
+    "EpisodeNumber": "3",
+    "YouTubeURL": "https://www.youtube.com/watch?v=nB5yc-sc1mo",
+    "YouTubeVideoId": "nB5yc-sc1mo",
+    "Duration": null,
+    "Season": "1",
+    "IsShort": "FALSE"
   }
 ]
