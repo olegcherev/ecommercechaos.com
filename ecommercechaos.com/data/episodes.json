@@ -73,5 +73,30 @@
     "Duration": null,
     "Season": "1",
     "IsShort": "FALSE"
+  },
+  {
+    "PageSlug": "ep-4-more-blog-posts",
+    "Status": "Published",
+    "PublishDate": "10.12.2026",
+    "UpdateDate": null,
+    "ParentPageSlug": null,
+    "MetaTitle": "eCommerce Chaos Ep. 4: More Blog Posts",
+    "Meta Description": "Kevin wants more traffic, so he asks Boxy for one blog post. Boxy hears that literally, and the printer does not stop.",
+    "Robots Meta Tag": "index, follow",
+    "Canonical URL": "https://ecommercechaos.com/",
+    "Schema Type": "TVEpisode",
+    "Primary Keyword": "ecommerce chaos episode 4",
+    "Secondary Keywords": "online store comedy, SEO, blog content, cut-paper animation",
+    "PageTitle": "Ep. 4: More Blog Posts",
+    "MainContent": "<p>Kevin wants more traffic, so he asks Boxy, his AI assistant, for one blog post. Boxy hears \"one blog post\" and gets to work. The printer does not stop.</p><p>Soon there are three posts, then a pile that buries Kevin at his desk: one hundred and eighty of them. The readers turn up, and Brenda has read forty posts. She still can't find where to buy socks.</p><p>Then Kevin's blog starts to outrank his shop.</p><p>A cut-paper comedy about running an online store. New chaos every week.</p>",
+    "AuthorName": "eCommerce Chaos",
+    "Tags": "SEO, blog content, Boxy, Brenda, animation",
+    "Featured Image": "https://i.ytimg.com/vi/39LHJIU2y_8/hqdefault.jpg",
+    "EpisodeNumber": "4",
+    "YouTubeURL": "https://www.youtube.com/watch?v=39LHJIU2y_8",
+    "YouTubeVideoId": "39LHJIU2y_8",
+    "Duration": null,
+    "Season": "1",
+    "IsShort": "FALSE"
   }
 ]
