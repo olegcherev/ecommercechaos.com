@@ -30,6 +30,10 @@ export async function generateAllStaticParams(): Promise<Array<{ slug: string[] 
       if (slug.length === 1 && slug[0] === 'home') {
         return false;
       }
+      // Dedicated route at app/slack-pack/page.tsx — exclude from [...slug]
+      if (slug.length === 1 && slug[0] === 'slack-pack') {
+        return false;
+      }
       // Exclude single-letter slugs (likely typos or invalid routes)
       if (slug.length === 1 && slug[0].length === 1) {
         return false;

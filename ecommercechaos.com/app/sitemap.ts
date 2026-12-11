@@ -30,16 +30,21 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const hierarchy = await getContentHierarchy(sitePath);
   
   // Remove duplicates and ensure root path is included
+  // Skip CMS root slug "home" (live URL is /) — dedicated routes like /slack-pack/ stay
   const uniquePaths = Array.from(new Set([
     '/', // Always include root
-    ...paths.filter(p => p !== '/'), // Add all other paths
+    ...paths.filter((p) => p !== '/' && p !== '/home' && p !== '/home/'),
   ]));
   
   // Generate sitemap entries with actual lastModified dates when available
   // Filter out future-dated blog posts (scheduled posts)
   const entries: MetadataRoute.Sitemap = uniquePaths
     .map((path) => {
-      const url = path === '/' ? baseUrl : `${baseUrl}${path}`;
+      let url = path === '/' ? baseUrl : `${baseUrl}${path}`;
+      // Match trailingSlash: true in next.config.js
+      if (!url.endsWith('/')) {
+        url += '/';
+      }
       
       // Try to get lastModified from content if available
       let lastModified = new Date();

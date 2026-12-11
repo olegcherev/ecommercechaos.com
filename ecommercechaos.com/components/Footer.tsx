@@ -31,6 +31,9 @@ export function Footer({ siteName = SITE.name }: FooterProps) {
             <Link href="/about/" className="font-display text-sm uppercase tracking-wider text-cream/80 hover:text-chaos">
               About
             </Link>
+            <Link href="/slack-pack/" className="font-display text-sm uppercase tracking-wider text-cream/80 hover:text-chaos">
+              Emoji Pack
+            </Link>
             <a
               href={SITE.shopUrl}
               target="_blank"
