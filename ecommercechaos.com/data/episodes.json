@@ -198,5 +198,30 @@
     "Duration": null,
     "Season": "1",
     "IsShort": "FALSE"
+  },
+  {
+    "PageSlug": "ep-9-final-v3-real-new",
+    "Status": "Published",
+    "PublishDate": "22.12.2026",
+    "UpdateDate": null,
+    "ParentPageSlug": null,
+    "MetaTitle": "eCommerce Chaos Ep. 9: Final_v3_REAL_new",
+    "Meta Description": "Cherry calls Kevin to say she makes mugs now. She sends her new product list as twelve files, and Boxy imports them all.",
+    "Robots Meta Tag": "index, follow",
+    "Canonical URL": "https://ecommercechaos.com/",
+    "Schema Type": "TVEpisode",
+    "Primary Keyword": "ecommerce chaos episode 9",
+    "Secondary Keywords": "online store comedy, product import, supplier files, cut-paper animation",
+    "PageTitle": "Ep. 9: Final_v3_REAL_new",
+    "MainContent": "<p>Cherry calls Kevin from her factory office. \"Hi Kevin! Cherry here. We make mugs now!\"</p><p>Kevin wants her new product list: \"Mugs? Send me your new product list.\" Cherry says, \"Sending, my friend! My files are very organized.\" Then twelve files land on his desktop.</p><p>\"Twelve files?\" Cherry answers, \"One list. Twelve versions.\" Kevin asks, \"Which one is final?\" Cherry: \"The newest. Or the one after.\"</p><p>Kevin tells Boxy to import them all. Boxy says, \"Done! Twelve hundred products.\" Kevin looks at his store: \"My store is one mug. Twelve hundred times.\"</p><p>So Kevin asks Boxy to delete the duplicates.</p><p>A cut-paper comedy about running an online store. New chaos every week.</p>",
+    "AuthorName": "eCommerce Chaos",
+    "Tags": "product import, Cherry, Boxy, duplicates, animation",
+    "Featured Image": "https://i.ytimg.com/vi/QCPL9zl8mh8/hqdefault.jpg",
+    "EpisodeNumber": "9",
+    "YouTubeURL": "https://www.youtube.com/watch?v=QCPL9zl8mh8",
+    "YouTubeVideoId": "QCPL9zl8mh8",
+    "Duration": null,
+    "Season": "1",
+    "IsShort": "FALSE"
   }
 ]
