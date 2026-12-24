@@ -1,13 +1,15 @@
 import Link from 'next/link';
 import { SocialLinks } from '@/components/SocialLinks';
 import { SITE } from '@/lib/site';
+import type { VideoCategory } from '@/lib/video-categories';
 
 interface FooterProps {
   siteName?: string;
   siteDomain?: string;
+  videoCategories?: VideoCategory[];
 }
 
-export function Footer({ siteName = SITE.name }: FooterProps) {
+export function Footer({ siteName = SITE.name, videoCategories = [] }: FooterProps) {
   const currentYear = new Date().getFullYear();
 
   return (
@@ -22,9 +24,15 @@ export function Footer({ siteName = SITE.name }: FooterProps) {
             {siteName}
           </p>
           <nav className="flex flex-wrap justify-center gap-x-8 gap-y-3">
-            <Link href="/#episodes" className="font-display text-sm uppercase tracking-wider text-cream/80 hover:text-chaos">
-              Episodes
-            </Link>
+            {videoCategories.map((category) => (
+              <Link
+                key={category.slug}
+                href={category.href}
+                className="font-display text-sm uppercase tracking-wider text-cream/80 hover:text-chaos"
+              >
+                {category.navLabel}
+              </Link>
+            ))}
             <Link href="/#characters" className="font-display text-sm uppercase tracking-wider text-cream/80 hover:text-chaos">
               Characters
             </Link>

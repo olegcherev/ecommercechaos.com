@@ -146,6 +146,12 @@ export async function getRootPage(
     return rootBySlug;
   }
   
+  // This site stores the homepage as PageSlug "home"
+  const homePage = getPageBySlug(hierarchy, 'home');
+  if (homePage) {
+    return homePage;
+  }
+
   // If not found, look for any page with no ParentPageSlug (or ParentPageSlug === '/')
   const rootPages = getRootPages(hierarchy);
   if (rootPages.length > 0) {

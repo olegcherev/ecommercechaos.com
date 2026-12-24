@@ -17,6 +17,12 @@
       "itemsPerPage": 12
     },
     {
+      "name": "videocategories",
+      "gid": "1963690928",
+      "layout": "videocategories",
+      "itemsPerPage": 48
+    },
+    {
       "name": "characters",
       "gid": "990573297",
       "layout": "default",

@@ -37,6 +37,31 @@ export async function generateRedirectsForSite(sitePath: string) {
 # /old-path /new-path 301
 # /another-old /another-new 302
 `;
+
+  // Video detail pages now live under their category, matching blog canonicals:
+  // /episodes/<slug>/ and /roast-my-store/<slug>/
+  try {
+    const episodesPath = join(sitePath, 'data', 'episodes.json');
+    const episodes = JSON.parse(await readFile(episodesPath, 'utf-8'));
+    if (Array.isArray(episodes)) {
+      const lines: string[] = [];
+      for (const episode of episodes) {
+        if (!episode || episode.Status !== 'Published' || !episode.PageSlug || !episode.ParentPageSlug) {
+          continue;
+        }
+        const slug = String(episode.PageSlug).replace(/^\/+|\/+$/g, '');
+        const parent = String(episode.ParentPageSlug).replace(/^\/+|\/+$/g, '');
+        if (!slug || !parent || slug === parent) continue;
+        lines.push(`/${slug}/ /${parent}/${slug}/ 301`);
+        lines.push(`/${slug} /${parent}/${slug}/ 301`);
+      }
+      if (lines.length > 0) {
+        redirectsContent += `\n# Legacy video URLs without the category slug\n${lines.join('\n')}\n`;
+      }
+    }
+  } catch {
+    // If episodes.json is missing, keep the default redirects file.
+  }
   
   // Save to public directory (will be copied to out/ during build)
   const publicDir = join(sitePath, 'public');

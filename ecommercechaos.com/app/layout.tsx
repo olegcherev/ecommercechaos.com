@@ -5,6 +5,7 @@ import './globals.css';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { getNavigationItems } from '@/lib/content';
+import { getVideoCategories } from '@/lib/video-categories';
 import { readFile } from 'fs/promises';
 import { join } from 'path';
 import { SITE } from '@/lib/site';
@@ -78,6 +79,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const sitePath = process.cwd();
   const config = await getSiteConfig();
   const navItems = await getNavigationItems(sitePath);
+  const videoCategories = await getVideoCategories(sitePath);
 
   return (
     <html lang="en" className="h-full scroll-smooth bg-ink antialiased">
@@ -101,9 +103,13 @@ gtag('js', new Date());`}
             height="0" width="0" style="display:none;visibility:hidden"></iframe>`,
           }}
         />
-        <Header navItems={navItems} siteName={config.siteName} />
+        <Header navItems={navItems} siteName={config.siteName} videoCategories={videoCategories} />
         <main className="flex-1">{children}</main>
-        <Footer siteName={config.siteName} siteDomain={config.siteDomain} />
+        <Footer
+          siteName={config.siteName}
+          siteDomain={config.siteDomain}
+          videoCategories={videoCategories}
+        />
       </body>
     </html>
   );

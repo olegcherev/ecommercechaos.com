@@ -14,6 +14,7 @@ import { getItemsPerPage, getSiteConfig } from '@/lib/config-utils';
 import { isBlogPost } from '@/lib/content-utils';
 import { isDateInPast } from '@/lib/date-utils';
 import type { ContentItem } from '@/lib/content-processor';
+import { VideoCategoryPage } from '@/components/VideoCategoryPage';
 
 // Do not export dynamicParams with output:'export' — Next 14 next-dev
 // falsely reports generateStaticParams as missing (vercel/next.js#56253).
@@ -160,6 +161,11 @@ export default async function DynamicPage({ params }: PageProps) {
     page.PageSlug === '/about' ||
     pageSlug === '/about' ||
     pageSlug === '/about/';
+
+  if (contentType === 'videocategories') {
+    const categorySlug = page.PageSlug.replace(/^\//, '');
+    return <VideoCategoryPage categorySlug={categorySlug} />;
+  }
 
   return (
     <>

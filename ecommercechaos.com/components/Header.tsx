@@ -1,29 +1,38 @@
 'use client';
 
 import { Popover, Transition } from '@headlessui/react';
-import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline';
+import { Bars3Icon, ChevronDownIcon, XMarkIcon } from '@heroicons/react/24/outline';
 import Image from 'next/image';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { Fragment, useEffect, useRef, useState } from 'react';
 import { SocialLinks } from '@/components/SocialLinks';
 import { SITE } from '@/lib/site';
+import type { VideoCategory } from '@/lib/video-categories';
 
 interface HeaderProps {
   navItems?: unknown[];
   siteName?: string;
+  videoCategories?: VideoCategory[];
 }
 
 const nav = [
-  { name: 'Episodes', href: '/#episodes', external: false },
   { name: 'Characters', href: '/#characters', external: false },
   { name: 'About', href: '/about/', external: false },
   { name: 'Shop', href: SITE.shopUrl, external: true },
   { name: 'YouTube', href: SITE.youtubeUrl, external: true },
 ];
 
-export function Header({ siteName = SITE.name }: HeaderProps) {
+export function Header({ siteName = SITE.name, videoCategories = [] }: HeaderProps) {
+  const pathname = usePathname();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [episodesOpen, setEpisodesOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
+  const episodesRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    setEpisodesOpen(false);
+  }, [pathname]);
 
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
@@ -66,6 +75,46 @@ export function Header({ siteName = SITE.name }: HeaderProps) {
             </div>
 
             <Popover.Group as="nav" className="hidden items-center gap-8 md:flex">
+              <div
+                ref={episodesRef}
+                className="relative"
+                onMouseEnter={() => setEpisodesOpen(true)}
+                onMouseLeave={() => setEpisodesOpen(false)}
+                onFocus={() => setEpisodesOpen(true)}
+                onBlur={(event) => {
+                  if (!episodesRef.current?.contains(event.relatedTarget as Node)) {
+                    setEpisodesOpen(false);
+                  }
+                }}
+              >
+                <Link
+                  href={videoCategories[0]?.href || '/episodes/'}
+                  className="inline-flex items-center gap-1 font-display text-sm uppercase leading-none tracking-wider text-cream hover:text-chaos"
+                  aria-haspopup="true"
+                  aria-expanded={episodesOpen}
+                >
+                  Episodes
+                  <ChevronDownIcon className="h-4 w-4" aria-hidden="true" />
+                </Link>
+                <div
+                  className={`absolute left-0 top-full z-50 min-w-[12rem] pt-3 transition ${
+                    episodesOpen ? 'visible opacity-100' : 'invisible opacity-0'
+                  }`}
+                >
+                  <div className="cardboard-panel overflow-hidden py-2">
+                    {videoCategories.map((category) => (
+                      <Link
+                        key={category.slug}
+                        href={category.href}
+                        onClick={() => setEpisodesOpen(false)}
+                        className="block px-4 py-2 font-display text-sm uppercase tracking-wider text-ink hover:bg-kraft/20 hover:text-chaos"
+                      >
+                        {category.navLabel}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </div>
               {nav.map((item) =>
                 item.external ? (
                   <a
@@ -126,6 +175,21 @@ export function Header({ siteName = SITE.name }: HeaderProps) {
                   </Popover.Button>
                 </div>
                 <nav className="grid gap-3 px-4 py-5">
+                  <div className="grid gap-2">
+                    <p className="mb-0 font-display text-lg uppercase tracking-wider text-ink">Episodes</p>
+                    <div className="ml-3 grid list-none gap-2 border-l-[3px] border-kraftEdge pl-3">
+                      {videoCategories.map((category) => (
+                        <Link
+                          key={category.slug}
+                          href={category.href}
+                          onClick={() => setIsMenuOpen(false)}
+                          className="font-display text-base uppercase tracking-wider text-ink hover:text-chaos"
+                        >
+                          {category.navLabel}
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
                   {nav.map((item) =>
                     item.external ? (
                       <a

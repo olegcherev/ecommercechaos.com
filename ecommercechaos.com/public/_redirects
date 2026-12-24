@@ -10,3 +10,29 @@
 # Example of valid redirects:
 # /old-path /new-path 301
 # /another-old /another-new 302
+
+# Legacy video URLs without the category slug
+/ep-1-10000-visitors-0-humans/ /episodes/ep-1-10000-visitors-0-humans/ 301
+/ep-1-10000-visitors-0-humans /episodes/ep-1-10000-visitors-0-humans/ 301
+/ep-2-day-four/ /episodes/ep-2-day-four/ 301
+/ep-2-day-four /episodes/ep-2-day-four/ 301
+/ep-3-just-one-small-enhancement/ /episodes/ep-3-just-one-small-enhancement/ 301
+/ep-3-just-one-small-enhancement /episodes/ep-3-just-one-small-enhancement/ 301
+/ep-4-more-blog-posts/ /episodes/ep-4-more-blog-posts/ 301
+/ep-4-more-blog-posts /episodes/ep-4-more-blog-posts/ 301
+/ep-5-365-pairs/ /episodes/ep-5-365-pairs/ 301
+/ep-5-365-pairs /episodes/ep-5-365-pairs/ 301
+/ep-6-brand-awareness/ /episodes/ep-6-brand-awareness/ 301
+/ep-6-brand-awareness /episodes/ep-6-brand-awareness/ 301
+/ep-7-course-correction/ /episodes/ep-7-course-correction/ 301
+/ep-7-course-correction /episodes/ep-7-course-correction/ 301
+/ep-8-please-hold/ /episodes/ep-8-please-hold/ 301
+/ep-8-please-hold /episodes/ep-8-please-hold/ 301
+/ep-9-final-v3-real-new/ /episodes/ep-9-final-v3-real-new/ 301
+/ep-9-final-v3-real-new /episodes/ep-9-final-v3-real-new/ 301
+/ep-10-untitled-product/ /episodes/ep-10-untitled-product/ 301
+/ep-10-untitled-product /episodes/ep-10-untitled-product/ 301
+/rms-01-created-to-care/ /roast-my-store/rms-01-created-to-care/ 301
+/rms-01-created-to-care /roast-my-store/rms-01-created-to-care/ 301
+/rms-02-auragano/ /roast-my-store/rms-02-auragano/ 301
+/rms-02-auragano /roast-my-store/rms-02-auragano/ 301

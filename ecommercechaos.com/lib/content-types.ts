@@ -4,6 +4,7 @@
 export const contentTypeToLayout: Record<string, string> = {
   'pages': 'default',
   'episodes': 'episodes',
+  'videocategories': 'videocategories',
   'characters': 'default',
 };
 

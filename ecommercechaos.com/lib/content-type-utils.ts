@@ -31,6 +31,18 @@ export async function determineDisplayContentType(
     }
   }
   
+  // If page is a video category, its children are episodes
+  if (pageContentType === 'videocategories') {
+    try {
+      const config = await getSiteConfig(sitePath);
+      if (config.sheets?.some((sheet) => sheet.name === 'episodes')) {
+        return 'episodes';
+      }
+    } catch {
+      // If config can't be read, continue with content type lookup
+    }
+  }
+
   // If page is a blogcategory, its children are blogposts
   if (pageContentType === 'blogcategories') {
     try {

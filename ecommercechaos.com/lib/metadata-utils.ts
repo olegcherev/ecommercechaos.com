@@ -20,7 +20,9 @@ export async function generatePageMetadata(
   const config = await getSiteConfig(sitePath);
   const siteDomain = config.siteDomain || '';
   const baseUrl = siteDomain ? `https://${siteDomain}` : '';
-  const pageUrl = baseUrl ? `${baseUrl}${pageSlug}` : pageSlug;
+  const normalizedPath = pageSlug.endsWith('/') || pageSlug === '/' ? pageSlug : `${pageSlug}/`;
+  const pageUrl = page['Canonical URL']
+    || (baseUrl ? `${baseUrl}${normalizedPath}` : normalizedPath);
 
   const title = page.MetaTitle || page.PageTitle || 'Page';
   const description = page['Meta Description'] || undefined;

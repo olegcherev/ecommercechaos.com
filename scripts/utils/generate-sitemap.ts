@@ -60,13 +60,23 @@ async function generateSitemapForSite(sitePath: string) {
       if (p === '/home' || p === '/home/') return false;
       
       // Filter out organizational pages that match content type names
-      // These are pages like "blogcategories" that are just organizational, not actual content
+      // These are pages like "blogcategories" that are just organizational, not actual content.
+      // Keep real listing pages such as /episodes even when a sheet is also named episodes.
       const normalizedPath = p.startsWith('/') ? p.slice(1) : p;
       const pathSegments = normalizedPath.split('/');
       const lastSegment = pathSegments[pathSegments.length - 1];
-      
-      // Check if the last segment (base slug) matches a content type name
-      return !contentTypeNames.has(lastSegment);
+
+      if (!contentTypeNames.has(lastSegment)) {
+        return true;
+      }
+
+      try {
+        const baseSlug = resolvePathToBaseSlug(hierarchy, p);
+        const page = baseSlug ? hierarchy[baseSlug] : null;
+        return Boolean(page && page.Status === 'Published' && page.PageTitle);
+      } catch {
+        return false;
+      }
     }),
   ]));
   
