@@ -310,5 +310,31 @@
     "Season": "1",
     "IsShort": "FALSE",
     "Category": "roast-my-store"
+  },
+  {
+    "PageSlug": "ep-11-importing-47",
+    "Status": "Published",
+    "PublishDate": "28.12.2026",
+    "UpdateDate": null,
+    "ParentPageSlug": "episodes",
+    "MetaTitle": "eCommerce Chaos Ep. 11: Importing… 47%",
+    "Meta Description": "Cherry sends Kevin a supplier file. Boxy imports it, the bar stops at 47%, and every restart imports the first half again.",
+    "Robots Meta Tag": "index, follow",
+    "Canonical URL": "https://ecommercechaos.com/episodes/ep-11-importing-47/",
+    "Schema Type": "TVEpisode",
+    "Primary Keyword": "ecommerce chaos episode 11",
+    "Secondary Keywords": "online store comedy, product import, supplier file, cut-paper animation",
+    "PageTitle": "Ep. 11: Importing… 47%",
+    "MainContent": "<p>Cherry, Kevin's supplier, calls him: \"Sock shop needs more products! Supplier file!\"</p><p>Kevin hands the file to Boxy: \"Boxy, import Cherry's file. Gently.\" The progress bar climbs to 10%, then 30%, then 47%. Then it stops. \"Connection lost\".</p><p>Boxy: \"Importing… 47%.\"</p><p>Kevin tries again: \"Come on, 47. Just a little further.\" He restarts the import, and the bar stops at 47% again. \"Importing… 47%. Still.\"</p><p>\"Fine. 46? I'll take 46.\" The third run stops at 46%. Boxy: \"46%. It heard you.\"</p><p>Then Kevin opens his store: \"Why do I have a hundred mugs?\" Boxy explains, \"Every restart imports the first half. Again.\"</p><p>Kevin asks, \"And the other half?\" Boxy: \"Still on the other side of the connection.\"</p><p>The finale of the supplier arc (Ep. 9 to Ep. 11).</p><p>A cut-paper comedy about running an online store. New chaos every week.</p>",
+    "AuthorName": "eCommerce Chaos",
+    "Tags": "product import, Cherry, Boxy, supplier file, animation",
+    "Featured Image": "https://i.ytimg.com/vi/ty9Pmy2r_HE/hqdefault.jpg",
+    "EpisodeNumber": "11",
+    "YouTubeURL": "https://www.youtube.com/watch?v=ty9Pmy2r_HE",
+    "YouTubeVideoId": "ty9Pmy2r_HE",
+    "Duration": null,
+    "Season": "1",
+    "IsShort": "FALSE",
+    "Category": "episodes"
   }
 ]

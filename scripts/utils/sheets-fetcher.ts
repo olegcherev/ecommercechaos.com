@@ -27,7 +27,7 @@ export async function fetchGoogleSheet(
   spreadsheetId: string,
   gid: string
 ): Promise<GoogleSheetsResponse> {
-  const url = `https://docs.google.com/spreadsheets/d/${spreadsheetId}/gviz/tq?gid=${gid}&tqx=out:json`;
+  const url = `https://docs.google.com/spreadsheets/d/${spreadsheetId}/gviz/tq?gid=${gid}&headers=1&tqx=out:json`;
 
   const response = await fetch(url);
   if (!response.ok) {
