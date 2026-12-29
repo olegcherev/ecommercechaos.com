@@ -92,7 +92,7 @@ function ecc_syncYouTubeEpisodes() {
       if (vid) existing[vid] = r + 1; // 1-based sheet row
     }
 
-    var maxByCategory = { episodes: 0, 'roast-my-store': 0 };
+    var maxByCategory = { episodes: 0, 'roast-my-store': 0, podcast: 0 };
     var epIdx = col('EpisodeNumber');
     if (epIdx !== -1) {
       for (var i = 1; i < data.length; i++) {
@@ -153,8 +153,12 @@ function ecc_syncYouTubeEpisodes() {
       if (nextNumber > (maxByCategory[category] || 0)) {
         maxByCategory[category] = nextNumber;
       }
-      var slugPrefix = category === 'roast-my-store' ? 'rms-' : 'ep-';
-      var slugNumber = category === 'roast-my-store'
+      var slugPrefix = category === 'roast-my-store'
+        ? 'rms-'
+        : category === 'podcast'
+          ? 'kbw-'
+          : 'ep-';
+      var slugNumber = (category === 'roast-my-store' || category === 'podcast')
         ? ('0' + nextNumber).slice(-2)
         : String(nextNumber);
       var slug = ecc_slugify_(slugPrefix + slugNumber + '-' + title);
@@ -180,7 +184,7 @@ function ecc_syncYouTubeEpisodes() {
         'Robots Meta Tag': 'index, follow',
         'Canonical URL':
           ECC_YT.SITE_BASE_URL.replace(/\/$/, '') + '/' + category + '/' + slug + '/',
-        'Schema Type': 'TVEpisode',
+        'Schema Type': category === 'podcast' ? 'PodcastEpisode' : 'TVEpisode',
         'Primary Keyword': 'ecommerce chaos',
         'Secondary Keywords': '',
         PageTitle: title,
@@ -244,12 +248,18 @@ function ecc_normalizeCategory_(value) {
   if (raw === 'roast-my-store' || raw === 'roast my store' || raw === 'rms') {
     return 'roast-my-store';
   }
+  if (raw === 'podcast' || raw === 'kbw' || raw === 'kevin & boxy weekly') {
+    return 'podcast';
+  }
   return 'episodes';
 }
 
 function ecc_classifyCategory_(title) {
   if (/roast my store/i.test(title) || /\bRMS\d*\b/i.test(title)) {
     return 'roast-my-store';
+  }
+  if (/kevin\s*&\s*boxy weekly/i.test(title) || /\bKBW\s*0*\d+\b/i.test(title) || /\bpodcast\b/i.test(title)) {
+    return 'podcast';
   }
   return 'episodes';
 }
@@ -258,6 +268,10 @@ function ecc_parseSeriesNumber_(title, category) {
   if (category === 'roast-my-store') {
     var rms = String(title || '').match(/\bRMS\s*0*(\d+)\b/i);
     return rms ? parseInt(rms[1], 10) : 0;
+  }
+  if (category === 'podcast') {
+    var kbw = String(title || '').match(/\bKBW\s*0*(\d+)\b/i);
+    return kbw ? parseInt(kbw[1], 10) : 0;
   }
   var ep = String(title || '').match(/\bEp\.?\s*0*(\d+)\b/i);
   return ep ? parseInt(ep[1], 10) : 0;
