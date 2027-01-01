@@ -141,6 +141,11 @@ function ecc_syncYouTubeEpisodes() {
         Logger.log(ECC_YT_LOG + ' skip short: ' + title);
         continue;
       }
+      // Shopify Guides are published separately, not as series episodes.
+      if (/shopify guides/i.test(title) || /\bSG\s*0*\d+\b/i.test(title)) {
+        Logger.log(ECC_YT_LOG + ' skip guide: ' + title);
+        continue;
+      }
 
       if (existing[videoId]) {
         Logger.log(ECC_YT_LOG + ' exists: ' + videoId);
